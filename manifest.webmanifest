@@ -1,0 +1,9 @@
+{
+  "name": "SATO Stock",
+  "short_name": "SATO Stock",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c8102e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
